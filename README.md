@@ -1,8 +1,8 @@
-# Super Sales Analysis | SQL • Excel • Power BI
+# Retail Revenue Profitability Analysis | SQL • Excel • Power BI
 
 ## Project Overview
 
-**Super Sales Analysis** is an end-to-end data analytics project focused on analyzing sales performance and generating actionable business insights from a Superstore dataset.
+**Retail Revenue Profitability Analysis** is an end-to-end data analytics project focused on analyzing retail sales performance and generating actionable business insights from a Superstore dataset.
 
 The project uses **PostgreSQL for data analysis, Microsoft Excel for exploratory analysis and reporting, and Power BI for interactive dashboarding**.
 
@@ -12,15 +12,15 @@ The analysis covers sales performance across customers, products, categories, se
 
 ## Business Objective
 
-The primary objective of this project is to understand sales performance and answer key business questions such as:
+The primary objective is to understand retail sales performance and answer key business questions:
 
-* Which customers generate the highest sales?
-* Which products contribute the most revenue?
-* Which categories and regions perform best?
-* How does sales performance vary by customer segment?
-* Which shipping modes generate the highest sales?
-* How have sales changed over time?
-* What is the year-over-year sales growth?
+- Which customers generate the highest sales?
+- Which products contribute the most revenue?
+- Which categories and regions perform best?
+- How does sales performance vary by customer segment?
+- Which shipping modes generate the highest sales?
+- How have sales changed over time?
+- What is the year-over-year sales growth?
 
 ---
 
@@ -30,57 +30,58 @@ The project uses a Superstore sales dataset containing **9,800 sales records**.
 
 ### Key Attributes
 
-* Order and shipping dates
-* Shipping mode
-* Customer information
-* Customer segment
-* Geographic information
-* Product and category information
-* Sales amount
+- Order and shipping dates
+- Shipping mode
+- Customer information
+- Customer segment
+- Geographic information
+- Product and category information
+- Sales amount
 
-The primary dataset contains **18 business columns**, including:
-
-`Order_ID`, `Order_Date`, `Ship_Date`, `Ship_Mode`, `Customer_ID`, `Customer_Name`, `Segment`, `Country`, `City`, `State`, `Region`, `Product_ID`, `Category`, `Sub_Category`, `Product_Name`, and `Sales`.
+The dataset contains 18 business columns, including customer, order, product, geographic, and sales information.
 
 ---
 
 ## Tools & Technologies
 
-| Tool                | Purpose                                               |
-| ------------------- | ----------------------------------------------------- |
-| **PostgreSQL**      | Data analysis and SQL querying                        |
-| **Microsoft Excel** | Exploratory analysis, Pivot Tables and visualizations |
-| **Power BI**        | Interactive dashboard and business reporting          |
-| **GitHub**          | Project documentation and version control             |
+| Tool | Purpose |
+|---|---|
+| PostgreSQL | Data analysis and SQL querying |
+| Microsoft Excel | Exploratory analysis, Pivot Tables and visualizations |
+| Power BI | Interactive dashboards and business reporting |
+| GitHub | Project documentation and version control |
 
 ---
 
 ## Project Workflow
 
 ```text
-Superstore Dataset
-        │
-        ▼
-   PostgreSQL
-   SQL Analysis
-        │
-        ├── Sales Analysis
-        ├── Customer Analysis
-        ├── Product Analysis
-        ├── Category Analysis
-        ├── Regional Analysis
-        └── YoY Growth
-        │
-        ▼
-      Excel
-        │
-        ├── Pivot Tables
-        └── Charts & Insights
-        │
-        ▼
-     Power BI
-        │
-        └── Interactive Dashboard
+Retail Sales Dataset (CSV)
+          |
+          v
+      PostgreSQL
+      SQL Analysis
+          |
+          |-- Sales Analysis
+          |-- Customer Analysis
+          |-- Product Analysis
+          |-- Category Analysis
+          |-- Regional Analysis
+          |-- YoY Growth
+          |
+          v
+        Excel
+          |
+          |-- Pivot Tables
+          |-- Charts & Insights
+          |
+          v
+       Power BI
+          |
+          |-- Interactive Dashboard
+          |
+          v
+    Business Insights
 ```
 
 ---
@@ -90,153 +91,140 @@ Superstore Dataset
 The PostgreSQL analysis includes:
 
 ### Sales Performance
-
-* Total sales
-* Sales by shipping mode
-* Sales by customer segment
-* Sales by category
-* Sales by region
+- Total sales
+- Sales by shipping mode
+- Sales by customer segment
+- Sales by category
+- Sales by region
 
 ### Customer & Product Analysis
-
-* Top 10 customers by sales
-* Top 10 products by sales
-* Top 5 states by sales
+- Top 10 customers by sales
+- Top 10 products by sales
+- Top 5 states by sales
 
 ### Time-Series Analysis
+- Monthly sales by year
+- Yearly sales
+- Year-over-year sales growth
 
-* Monthly sales by year
-* Yearly sales
-* Year-over-year sales growth
-
-The project also uses SQL window functions such as **`LAG()`** to compare annual sales performance with the previous year.
+SQL window functions such as `LAG()` are used to compare annual sales performance with the previous year.
 
 ---
 
 ## Excel Analysis
 
-The Excel workbook contains the source dataset along with a dedicated **P.T & Charts** analysis sheet.
+The Excel workbook contains the source dataset and a dedicated **P.T & Charts** analysis sheet.
 
 ### Analysis Includes
-
-* Top 10 Customers
-* Top 10 Products
-* Pivot-based sales analysis
-* Charts and visual summaries
-* Sales performance analysis across different business dimensions
-
-The workbook provides a structured view of the data and supports the findings generated through SQL analysis.
+- Top 10 Customers
+- Top 10 Products
+- Pivot-based sales analysis
+- Pivot Charts and visual summaries
+- Sales performance analysis across business dimensions
 
 ---
 
 ## Power BI Dashboard
 
-The Power BI dashboard provides an interactive reporting layer for exploring sales performance.
+The Power BI dashboard provides an interactive reporting environment for analyzing retail sales performance.
 
-The dashboard is designed to analyze sales across key dimensions such as:
+The dashboard focuses on:
 
-* Time
-* Customers
-* Products
-* Categories
-* Regions
-* Segments
-* Shipping modes
+- Sales performance
+- Customer analysis
+- Product performance
+- Category analysis
+- Regional sales
+- Customer segments
+- Shipping modes
+- Sales trends
 
-Interactive visuals allow users to explore the data and identify important sales patterns.
+Interactive visuals help explore sales patterns and identify business insights.
 
 ---
 
 ## Key Analytical Areas
 
 ### Customer Performance
-
 Identifying high-value customers based on total sales.
 
 ### Product Performance
-
-Identifying the products generating the highest sales.
+Identifying products generating the highest sales.
 
 ### Category Performance
-
-Comparing sales contribution across product categories.
+Comparing sales contributions across product categories.
 
 ### Regional Performance
-
 Understanding sales distribution across geographical regions.
 
 ### Segment Performance
-
 Comparing sales generated by different customer segments.
 
 ### Shipping Analysis
-
-Evaluating sales contribution across shipping modes.
+Evaluating sales contributions across shipping modes.
 
 ### Sales Trends
-
 Analyzing monthly and yearly sales trends and measuring year-over-year growth.
 
 ---
 
 ## Key Skills Demonstrated
 
-### SQL
+**SQL**
+- PostgreSQL
+- Data querying and aggregation
+- GROUP BY and ORDER BY
+- Date-based analysis
+- Window Functions
+- LAG()
+- Year-over-year analysis
 
-* Data querying
-* Aggregations
-* `GROUP BY`
-* `ORDER BY`
-* Filtering
-* Date-based analysis
-* Window functions
-* `LAG()`
-* Year-over-year analysis
+**Excel**
+- Pivot Tables
+- Pivot Charts
+- Data analysis
+- Data summarization
+- Business reporting
+- Data visualization
 
-### Excel
-
-* Pivot Tables
-* Pivot Charts
-* Data analysis
-* Data summarization
-* Business reporting
-* Data visualization
-
-### Power BI
-
-* Dashboard development
-* Interactive reporting
-* Business intelligence
-* Data visualization
-* KPI-oriented analysis
+**Power BI**
+- Dashboard development
+- Interactive reporting
+- Business Intelligence
+- Data visualization
+- KPI-oriented analysis
 
 ---
 
-## Project Files
+## Project Structure
 
 ```text
-Super-Sales-Analysis/
+Retail_Revenue_Profitability_Analysis/
 │
-├── Super_Sales_project.sql
-├── Super Sales Insights.xlsx
-├── Super_Sales_dashboards.pbix
-└── README.md
+├── README.md
+├── excel_sales_report.xlsx
+├── retail_revenue_analysis.sql
+├── retail_revenue_dashboard.pbix
+└── retail_sales_data.csv
 ```
 
-| File                          | Description                                             |
-| ----------------------------- | ------------------------------------------------------- |
-| `Super_Sales_project.sql`     | PostgreSQL table creation and sales analysis queries    |
-| `Super Sales Insights.xlsx`   | Excel-based analysis, Pivot Tables, charts and insights |
-| `Super_Sales_dashboards.pbix` | Power BI interactive sales dashboard                    |
-| `README.md`                   | Project documentation                                   |
+### Project Files
+
+| File | Description |
+|---|---|
+| `README.md` | Project documentation |
+| `excel_sales_report.xlsx` | Excel analysis, Pivot Tables, charts and insights |
+| `retail_revenue_analysis.sql` | PostgreSQL table creation and sales analysis queries |
+| `retail_revenue_dashboard.pbix` | Interactive Power BI sales dashboard |
+| `retail_sales_data.csv` | Original retail sales dataset |
 
 ---
 
 ## Key Takeaway
 
-This project demonstrates an end-to-end approach to **business data analysis**, from querying and analyzing raw sales data in SQL to creating structured Excel insights and an interactive Power BI dashboard.
+This project demonstrates an end-to-end approach to retail business data analysis, from querying and analyzing raw sales data in PostgreSQL to creating structured Excel reports and interactive Power BI dashboards.
 
-It demonstrates the ability to transform raw transactional data into **meaningful business analysis and decision-support reporting**.
+It demonstrates the ability to transform raw transactional data into meaningful business insights and decision-support reports.
 
 ---
 
